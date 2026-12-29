@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2026.9.16.post2
+  version: "2026.12.29"
 
 package:
   name: s1ifr
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/s1ifr/s1ifr-${{ version }}.tar.gz
-  sha256: ce3c8bc614e0575a4228875bd0eea991d25989dcb60d03a8da3bf81d6124dd98
+  sha256: 93053821b97c2a2efeb05482b84320e1db2bd295ede41d7febbcea6e6d8a47d5
 
 build:
   number: 0
